@@ -1,5 +1,7 @@
 # Web GLB Optimizer
 
+[![CI](https://github.com/litwinowkirill2026-coder/blender-web-glb-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/litwinowkirill2026-coder/blender-web-glb-optimizer/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/litwinowkirill2026-coder/blender-web-glb-optimizer)](https://github.com/litwinowkirill2026-coder/blender-web-glb-optimizer/releases/latest) ![Blender 4.4+](https://img.shields.io/badge/Blender-4.4%2B-orange)
+
 **Export web-ready GLB files to a hard budget of triangles, texture size and megabytes, without touching your scene.**
 
 ![Source mesh and three LODs with Draco compression](docs/lods.png)
@@ -21,7 +23,7 @@ Product configurators, AR previews and 3D viewers on websites need small, predic
 
 ## Install
 
-Blender 4.4 or newer (tested on 5.3). *Edit → Preferences → Get Extensions → ⌄ → Install from Disk…*
+Blender 4.4 or newer (tested on 5.3). Download the ZIP from [Releases](../../releases/latest), then *Edit → Preferences → Get Extensions → ⌄ → Install from Disk…*
 
 ## Usage
 

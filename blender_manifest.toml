@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+
+id = "web_glb_optimizer"
+version = "1.0.0"
+name = "Web GLB Optimizer"
+tagline = "Export web-ready GLB to a triangle, texture and file-size budget"
+maintainer = "Kirill Litvinov"
+type = "add-on"
+website = "https://github.com/litwinowkirill2026-coder/blender-web-glb-optimizer"
+
+tags = ["Import-Export", "Mesh"]
+
+blender_version_min = "4.4.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Kirill Litvinov"]
+
+[permissions]
+files = "Write GLB files and a JSON report to the chosen folder"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/tests/", "/docs/", "*.zip", "/.github/"]
